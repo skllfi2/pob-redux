@@ -476,6 +476,7 @@
   }
   .stats.busy {
     opacity: 0.6;
+    transition-delay: 500ms;
   }
   .empty {
     flex: 1;
